@@ -8,4 +8,4 @@
 
 During this project, we aim to assemble the genome of the oomycete *Phytophthora andina* (*P. andina*) and analyse its chitin synthase genes. 
 
-We were provided with a dataset containing Illumina reads of the *P. andina* genome. This file contains 59260666 reads. 
+We were provided with a dataset containing Illumina reads of the *P. andina* genome. This file contains 44 445 500 reads. 
