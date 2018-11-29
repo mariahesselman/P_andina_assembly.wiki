@@ -15,6 +15,7 @@ recommended by illumina
 1. How to check if there is paired-end or not
 2. No de novo assembly, because already known genome. Hard to compare
 3. Assembly validation
+
 __When git committing, specify the git branch__
 
 
