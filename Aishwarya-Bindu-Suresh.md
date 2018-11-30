@@ -13,6 +13,16 @@
 * Compare CHS genes from P.andina with genes from P.infestans 
 * Identify unknown Phytophthora
 ### **Assemblers:Abyss,Forge,Trinity and Velvet**
+**Date: 30/11/2018**
+* How to organize this project? 
+[A Quick Guide to Organizing Computational Biology Projects](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424)
+* Read manual on velvet assembler
+* Perform genome assembly with velvet 
+* Try genome assembly with kmer=29 and then use velvet optimiser to get the best kmer
+* Should fastqc be used on SAM file since the reads are already collapsed into single end reads?
+* How to validate assembly? Read about ways to do it. What is the best way to validate?
+* Details on data:
+ 
 
 
 
