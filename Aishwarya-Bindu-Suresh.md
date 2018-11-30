@@ -25,6 +25,13 @@
 * How to validate assembly? Read about ways to do it. What is the best way to validate? Use 
   BUSCO?REAPR?
 * Details on data:
+[SRR1817238 ](https://www.ncbi.nlm.nih.gov/sra/?term=SRR1817238)
+1. Short reads
+2. Sequenced using Illumina Hiseq 2000
+3. PALEOMIX pipeline was used for preprocessing
+[PALEOMIX documentation](https://media.readthedocs.org/pdf/paleomix/latest/paleomix.pdf)
+4.Paired reads overlapping by 11bp were collapsed into single reads using PALEOMIX with re- 
+  caliberated base quality
 
  
 
