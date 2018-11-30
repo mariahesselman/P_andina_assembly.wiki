@@ -17,11 +17,15 @@
 * How to organize this project? 
 [A Quick Guide to Organizing Computational Biology Projects](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424)
 * Read manual on velvet assembler
+* Should we use fastqc on the fastq file? Even when the data has  been assembled before and we 
+  are not dealing with raw reads?
 * Perform genome assembly with velvet 
 * Try genome assembly with kmer=29 and then use velvet optimiser to get the best kmer
-* Should fastqc be used on SAM file since the reads are already collapsed into single end reads?
-* How to validate assembly? Read about ways to do it. What is the best way to validate?
+* Should fastqc be used on SAM file after assembly?
+* How to validate assembly? Read about ways to do it. What is the best way to validate? Use 
+  BUSCO?REAPR?
 * Details on data:
+
  
 
 
