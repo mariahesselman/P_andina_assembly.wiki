@@ -16,3 +16,19 @@ We were provided with a dataset containing Illumina reads of the *P. andina* gen
 We decided that each member of our group is going to try one assembler and then we will compare the produced contains. Today, I am trying out abyss and looking up the different parameters. 
 
 Abyss: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2694472/ 
+
+## Saturday December 1, 2018
+### First test assembly done with Abyss
+
+Today I looked at the results from a first test assembly that I ran using the command:
+
+`abyss-pe k=64 name=first_assembly se=/home/mches/P_andina/data/Phytophthora_andina/SRR1817238.fastq`
+
+I did not put much thought into the chosen k-mer size because I just wanted to make sure that the assembly would work. 
+
+The resulting contigs have the following statistics:
+
+`n       n:500   L50     min     N80     N50     N20     E-size  max     sum     name
+2660545 51674   19380   500     571     724     1028    832     3788    38.2e6  first_assembly-unitigs.fa`
+
+The next step is to read literature and find out what a suitable k-mer size is for our data as well as other parameters that can be tweaked. 
