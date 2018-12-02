@@ -45,7 +45,7 @@ Based on FastQC
 1. contiguity: Producing the longest contigs. e.g. N50
 2. correctness: assembling contigs with fewer errors.
 3. completeness: cover the entire original sequence and minimize missing regions.
-__I would rather have longer contigs instead of having high accuracy because of the lack of genome info. __
+__I would rather have longer contigs instead of having high accuracy because of the lack of genome info.
 __N50__ is a good way to evaluate. However, it rewards misjoining. 
 ### Step5: Adjusting parameters
 The assemblers are very sensitive to parameters.
