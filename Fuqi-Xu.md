@@ -26,6 +26,7 @@ __When git committing, specify the git branch__
    BUSCO
 
 # 2018.12.02
+## LITERATURE
 ## Assembly tutorial: Biostar handbook
 The _white whale_ of assembly: Obtaining a single linear genome. However, this is not possible because of the large-scale genomic variation.
 
@@ -64,4 +65,40 @@ IGV, coverage
 ## P.infestans genome paper 
 __Nice Paper!__
 ![genome assembly statistics](https://media-nature-com.focus.lib.kth.se/full/nature-assets/nature/journal/v461/n7262/images/nature08358-t1.jpg)
+## INPUT DATA DESCRIPTION
+## SRR1817238
+file size = 4.1Gb
+
+#spots = 44.4M
+
+#bases = 6.7Gbp
+
+#size = 4.4G
+
+#Reads = 44445500  `zcat SRR.fastq.gz | wc -l` , devided by 4
+
+GC content: 49.5%
+
+Format: 
+Illumina fastq four line
+
+Preprocess:
+1. Low-quality bases and residual adapter seuqenece ware trimmed from the 3' end of DNA reads with a mismatch rate of 0.333
+2. Paired reads overlapping by at least 11bp were collapsed into a single read with a recalibrated base quality.
+3. Reads shorter than 25bp are removed.
+
+__I am not going to perform quality control of the reads data since the data is preprocessed already.__
+
+> __zcat + pipeline__ exploring large file without complete decompressing.
+
+## SOFTWARE
+> module add bioinfo-tools
+>
+> module avail
+>
+__trinity/2.8.2__
+
+
+
+
 
