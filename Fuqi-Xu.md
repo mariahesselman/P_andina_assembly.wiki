@@ -83,7 +83,7 @@ Format:
 Illumina fastq four line
 
 Preprocess:
-1. Low-quality bases and residual adapter seuqenece ware trimmed from the 3' end of DNA reads with a mismatch rate of 0.333
+1. Low-quality bases and residual adapter sequence were trimmed from the 3' end of DNA reads with a mismatch rate of 0.333
 2. Paired reads overlapping by at least 11bp were collapsed into a single read with a recalibrated base quality.
 3. Reads shorter than 25bp are removed.
 
