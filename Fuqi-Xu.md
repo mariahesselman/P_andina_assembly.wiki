@@ -61,5 +61,7 @@ IGV, coverage
 4. Important genes in identification: ypt1, trp1, btub, PiTG11126
 5. __P._infestans_ genome is large(240Mb), highly repetitive(~74%) and identical or nearly identical with P._andina_ in ITS sequences.__
 6. The Andes are a hotspot of Phytophthora diversification.
-
+## P.infestans genome paper 
+__Nice Paper!__
+![genome assembly statistics](https://media-nature-com.focus.lib.kth.se/full/nature-assets/nature/journal/v461/n7262/images/nature08358-t1.jpg)
 
