@@ -28,8 +28,8 @@ I did not put much thought into the chosen k-mer size because I just wanted to m
 
 The resulting contigs have the following statistics:
 
-`n       n:500   L50     min     N80     N50     N20     E-size  max     sum     name
+`n       n:500   L50     min     N80     N50     N20     E-size  max     sum     name`
 
-2660545 51674   19380   500     571     724     1028    832     3788    38.2e6  first_assembly-unitigs.fa`
+`2660545 51674   19380   500     571     724     1028    832     3788    38.2e6  first_assembly-unitigs.fa`
 
 The next step is to read literature and find out what a suitable k-mer size is for our data as well as other parameters that can be tweaked. 
