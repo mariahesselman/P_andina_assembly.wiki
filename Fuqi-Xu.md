@@ -96,7 +96,7 @@ __I am not going to perform quality control of the reads data since the data is 
 >
 > module avail
 >
-__trinity/2.8.2__
+> trinity/2.8.2
 
 # 2018.12.03
 Trinity is a transcriptome assembler. Lars recommended __SGA__ as an alternative assembler.
