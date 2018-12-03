@@ -64,7 +64,7 @@ IGV, coverage
 6. The Andes are a hotspot of Phytophthora diversification.
 ## P.infestans genome paper 
 __Nice Paper!__
-![genome assembly statistics](https://media-nature-com.focus.lib.kth.se/full/nature-assets/nature/journal/v461/n7262/images/nature08358-t1.jpg)
+![genome assembly statistics](https://media.nature.com/full/nature-assets/nature/journal/v461/n7262/images/nature08358-t1.jpg)
 ## INPUT DATA DESCRIPTION
 ## SRR1817238
 file size = 4.1Gb
