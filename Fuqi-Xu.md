@@ -98,7 +98,18 @@ __I am not going to perform quality control of the reads data since the data is 
 >
 __trinity/2.8.2__
 
+# 2018.12.03
+Trinity is a transcriptome assembler. Lars recommended __SGA__ as an alternative assembler.
+> module add bioinfo-tools
+>
+> module avail
+>
+>'SGA/0.10.14'
 
-
+SGA is a __de novo__ genome assembler based on the concept of __string graphs__. The major goal of SGA is to be very __memory efficient__, which is achieved by using a compressed representation of DNA sequence reads.
+### Readings
+1. [The SGA assembler](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3290790/) 
+2. [SGA example](https://github.com/jts/sga/tree/master/src/examples) 
+3. [assembly tutorial overall](https://bioinformaticsdotca.github.io/BiCG_2017_mod3_assembly)
 
 
