@@ -32,6 +32,7 @@
 [PALEOMIX documentation](https://media.readthedocs.org/pdf/paleomix/latest/paleomix.pdf)
 4.Paired reads overlapping by 11bp were collapsed into single reads using PALEOMIX with re- 
   caliberated base quality
+
 **Date: 4/12/2018**
 * **Problem:**Velvet could not generate index files due segmentation fault 
 * Genome assembly could not be generated
