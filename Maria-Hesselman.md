@@ -33,4 +33,4 @@ The resulting contigs have the following statistics:
 `2660545 51674   19380   500     571     724     1028    832     3788    38.2e6  first_assembly-unitigs.fa`
 
 The next step is to read literature and find out what a suitable k-mer size is for our data as well as other parameters that can be tweaked. 
-![](~/Downloads/R1D.jpg)
+
