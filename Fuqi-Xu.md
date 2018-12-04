@@ -112,4 +112,9 @@ SGA is a __de novo__ genome assembler based on the concept of __string graphs__.
 2. [SGA example](https://github.com/jts/sga/tree/master/src/examples) 
 3. [assembly tutorial overall](https://bioinformaticsdotca.github.io/BiCG_2017_mod3_assembly)
 
-
+# 2018.12.04
+### STEP1: SGA preprocess
+Prepare reads for assembly. It can perform optional quality filtering/trimming. By default
+it will discard reads that have uncalled bases ('N' or '.'). It is mandatory to run this command on real data. 
+>sga preprocess -o SRRxxx.pre.fastq.gz SRRxxx.fastq.gz
+### STEP2: SGA indexing
