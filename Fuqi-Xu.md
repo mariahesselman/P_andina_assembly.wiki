@@ -183,3 +183,7 @@ __VERY STRANGE OUTPUT__
   
     @SRR1817238.23426338 in reads.errorCorrection.k30.fastq contains non-ATGC characters.
 
+!(strange read file)[https://github.com/FuqiXu/BB2289/blob/master/Screenshot_2018-12-06_00-12-43.png]
+
+__I am considering discarding this read.__
+
