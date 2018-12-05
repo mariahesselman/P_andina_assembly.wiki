@@ -117,4 +117,69 @@ SGA is a __de novo__ genome assembler based on the concept of __string graphs__.
 Prepare reads for assembly. It can perform optional quality filtering/trimming. By default
 it will discard reads that have uncalled bases ('N' or '.'). It is mandatory to run this command on real data. 
 >sga preprocess -o SRRxxx.pre.fastq.gz SRRxxx.fastq.gz
-### STEP2: SGA indexing
+
+# 2018.12.05
+    #!/bin/bash
+    CPU=16
+Maybe I can try more CPUs
+
+    # correction k mer
+    CK=30
+    # require at least N kmer coverage for each kmer in a read
+    COV_FILTER=4
+    # overlap parameter for final assembly
+    OL=75
+    # max gap difference
+    MAX_GAP_DIFF=1
+    # Overlap size
+    MOL=55
+
+I copied these parameters from the sga example script directly. __Will adjust them after getting primary results.__
+
+    # Parameter for the small repeat resolution algorithm
+    R=10
+
+In the example, they said this is the only parameter. __I Dont understand__
+
+### preprocess
+    sga preprocess -o SRR1817238.pre.fastq /proj/uppstore2018202/fuqi/SRR1817238.fastq
+    echo "preprocess done"
+
+44398572 reads out of 44445500 reads are kept. 99.89%
+
+68 reads failed primer screening
+
+### Indexing
+
+    # indexing done
+    sga index -t 16 --no-reverse SRR1817238.pre.fastq
+    echo " indexing done"
+
+### Error correction
+
+    # perform error correction with k-mer 
+    sga correct -k $CK --discard --learn -t $CPU -o reads.errorCorrection.k$CK.fastq SRR1817238.pre.fastq
+    echo "sga correction done" 
+
+Output: k-mer coverage histogram __needs further interpretation__
+
+One step is run-length burrows-wheeler transform: __For compression?__
+
+parameters in error correction:
+
+min count max base = 4
+
+base threshold = 2
+
+count offset = 1
+
+__No idea what they are__
+
+### index corrected data
+    sga index -t $CPU reads.errorCorrection.k$CK.fastq
+    echo "sga index corrected data done"
+
+__VERY STRANGE OUTPUT__
+  
+    @SRR1817238.23426338 in reads.errorCorrection.k30.fastq contains non-ATGC characters.
+
