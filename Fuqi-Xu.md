@@ -175,7 +175,7 @@ count offset = 1
 
 __No idea what they are__
 
-### index corrected data
+### Index corrected data
     sga index -t $CPU reads.errorCorrection.k$CK.fastq
     echo "sga index corrected data done"
 
@@ -186,4 +186,8 @@ __VERY STRANGE OUTPUT__
 ![strange read file](https://github.com/FuqiXu/BB2289/blob/master/Screenshot_2018-12-06_00-12-43.png)
 
 __I am considering discarding this read.__
+
+## Skype with Lars
+1. k-mers that have tried : 64bp to 160bp
+2. Phylogenic analysis might be helpful in the gene and species identification stage.
 
