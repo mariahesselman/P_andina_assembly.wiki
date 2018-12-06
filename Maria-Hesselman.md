@@ -32,6 +32,8 @@ The resulting contigs have the following statistics:
 
 `2660545 51674   19380   500     571     724     1028    832     3788    38.2e6  first_assembly-unitigs.fa`
 
+N50 = 724
+
 The next step is to read literature and find out what a suitable k-mer size is for our data as well as other parameters that can be tweaked. 
 
 
@@ -41,6 +43,16 @@ The next step is to read literature and find out what a suitable k-mer size is f
 The previous time I ran the assembly, I used a k-mer size of 64. To see if I get a better N50 score when changing the k-mer size, I re-ran the assembly with a k-mer size of 90 and 50. The maximum k-mer value for Abyss is 96. 
 
 While this is running, I am reading about the genome of *P. infestans*, one of the species which *P. andina* is a hybrid of. According to some, *P. infestans* originated in the Toluca valley of Mexico, which is where I am from. That was very interesting. 
+
+The assembly with a k-mer size of 90 had a lower N50 score than the one with k-mer size 64.
+
+N50 = 873 (k-mer size 50)
+
+N50 = 724 (k-mer size 64)
+
+N50 = 694 (k-mer size 90)
+
+
 
 *References* 
 
