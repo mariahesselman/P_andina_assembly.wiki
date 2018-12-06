@@ -34,3 +34,16 @@ The resulting contigs have the following statistics:
 
 The next step is to read literature and find out what a suitable k-mer size is for our data as well as other parameters that can be tweaked. 
 
+
+## Thursday December 6, 2018
+### Finding a better k-mer size
+
+The previous time I ran the assembly, I used a k-mer size of 64. To see if I get a better N50 score when changing the k-mer size, I re-ran the assembly with a k-mer size of 90 and 50. The maximum k-mer value for Abyss is 96. 
+
+While this is running, I am reading about the genome of *P. infestans*, one of the species which *P. andina* is a hybrid of. According to some, *P. infestans* originated in the Toluca valley of Mexico, which is where I am from. That was very interesting. 
+
+*References* 
+
+[Genome sequence and analysis of the Irish potato famine pathogen Phytophthora infestans (Haas et al., 2009)](https://www-nature-com.focus.lib.kth.se/articles/nature08358)
+
+[Genomic Characterization of a South American Phytophthora Hybrid Mandates Reassessment of the Geographic Origins of Phytophthora infestans (Martin et al. 2015)](https://academic.oup.com/mbe/article/33/2/478/2579558)
