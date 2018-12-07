@@ -36,7 +36,17 @@
 **Date: 4/12/2018**
 * **Problem:**Velvet could not generate index files due segmentation fault 
 * Genome assembly could not be generated
-* **Solution:**Use SPAdes or put data in velvet software folder 
+* **Solution:**Use SPAdes or put data in velvet software folder
+
+**Date: 7/12/2018** 
+* Tried spades instead of velvet, got an assembly but with an error message saying that the job was finished abnormally
+* Default kmer values were used with spades
+* Memory issues were experienced.
+* Find a way to get N50 value from spades output
+*  Bandage can be used to look at contigs.
+* Try velvet again with 30 as kmer value
+* Set path of output directory from velvet to uppstore
+
 
 
 
