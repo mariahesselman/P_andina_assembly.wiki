@@ -47,6 +47,13 @@
 * Try velvet again with 30 as kmer value
 * Set path of output directory from velvet to uppstore
 
+**Date: 14/12/2018**
+* Managed to run velvet assembler on dataset with Kmer value 30
+* Ran sbatch script to execute VelvetOptimizer on dataset to find the optimum Kmer value.
+* Program will try Kmer values from 31 to 40 on dataset
+* Based on results try different range of values
+* Had a meeting with project group to divide up tasks
+ 
 
 
 
