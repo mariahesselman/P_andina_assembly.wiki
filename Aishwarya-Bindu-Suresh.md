@@ -53,6 +53,9 @@
 * Program will try Kmer values from 31 to 40 on dataset
 * Based on results try different range of values
 * Had a meeting with project group to divide up tasks
+* Attended lecture on poster presentation
+* Read paper on poster presentation
+
  
 
 
