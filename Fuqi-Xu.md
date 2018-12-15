@@ -201,7 +201,19 @@ It shows how often a kmer appears in the reads database. For example, coverage 9
 Solved by rerun.
 
 # 2018.12.12
-#!!!!!!
+Compute the structure of the string graph
+
+`    $SGA_BIN overlap -m $MOL -t $CPU merged.k$CK.rmdup.fa`
+
+    `string graph structure computation done`
+
+Perform the contig assembly without bubble popping
+
+`    $SGA_BIN assemble -m $OL -g $MAX_GAP_DIFF -r $R -o assemble.m$OL merged.k$CK.rmdup.asqg.gz`
+
+    `Error: Unknown ASQG file record tag: >m^K¢ü^?`
+
+__This error is annoying! I tried to rerun it from the start many times, still can't solve it.__
 
 # 2018.12.15
 I can't solve the interupped data problem. So I re downloaded the data and run everything again. Last time, I used _wget_ for downloading from NCBI. It is slightly different with the data stored in uppmax.This time I download the fastq file with:
