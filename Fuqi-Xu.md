@@ -139,7 +139,7 @@ I copied these parameters from the sga example script directly. __Will adjust th
     # Parameter for the small repeat resolution algorithm
     R=10
 
-In the example, they said this is the only parameter. __I Dont understand__
+In the example, they said this is the only parameter. __I Don't understand__
 
 ### preprocess
     sga preprocess -o SRR1817238.pre.fastq /proj/uppstore2018202/fuqi/SRR1817238.fastq
@@ -188,6 +188,23 @@ __VERY STRANGE OUTPUT__
 __I am considering discarding this read.__
 
 ## Skype with Lars
-1. k-mers that have tried : 64bp to 160bp
+1. k-mers that have tried: 64bp to 160bp
 2. Phylogenic analysis might be helpful in the gene and species identification stage.
 
+# 2018.12.07
+### kmer coverage histogram, output of the sequencing error correction
+![kmer coverage histogram](https://github.com/FuqiXu/images/blob/master/kmer%20coverage%20histogran.png)
+
+It shows how often a kmer appears in the reads database. For example, coverage 9, counts 24000, means there are 24000 kmers that appear nine times in the whole dataset. The high count number in coverage one indicates that there are many kmers that only appeared once. It might because of sequencing errors. As for the kmers with coverage higher than 73, it indicates there are many repetitive areas, which agrees with the description of _P.infestan_ genome. In _P.infestan_genenome_, there are around 74% repetitive regions.
+
+### File corruption problem
+Solved by rerun.
+
+# 2018.12.12
+#!!!!!!
+
+# 2018.12.15
+I can't solve the interupped data problem. So I re downloaded the data and run everything again. Last time, I used _wget_ for downloading from NCBI. It is slightly different with the data stored in uppmax.This time I download the fastq file with:
+
+    module add sratools/2.9.1-1
+    fastq-dump -F SRR1817238
