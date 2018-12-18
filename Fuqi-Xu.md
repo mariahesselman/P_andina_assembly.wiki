@@ -255,9 +255,12 @@ After tryed kmer 31,41,51,61,71,81,91 in SKESA. I used QUAST to evaluate these s
 
 QUAST is very fast!
 
+![QUAST cumulative length](https://github.com/FuqiXu/images/blob/master/cumulative%20length.png)
+
 ![QUAST statistics summary](https://github.com/FuqiXu/images/blob/master/statistics.png)
 
-![QUAST cumulative length](https://github.com/FuqiXu/images/blob/master/cumulative%20length.png)
+Based on this table, __kmer = 41 is the best parameter__, although the N50 is not the biggest.
+
 
 
  
