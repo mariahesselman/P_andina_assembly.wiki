@@ -220,3 +220,43 @@ I can't solve the interupped data problem. So I re downloaded the data and run e
 
     module add sratools/2.9.1-1
     fastq-dump -F SRR1817238
+# 2018.12.16
+After getting new dataset, re-run the program, checking the script, I still come across interupptions in SGA. And I can't find a solution in google. __ I give up :(__
+
+# 2018.12.17
+I switched to __SKESA__
+
+"SKESA is a DeBruijn graph-based de-novo assembler designed for assembling reads of microbial genomes sequenced using Illumina. Comparison with SPAdes and MegaHit shows that SKESA produces assemblies that have high sequence quality and contiguity, handles low-level contamination in reads, is fast, and produces an identical assembly for the same input when assembled multiple times with the same or different compute resources. SKESA has been used for assembling over 272,000 read sets in the Sequence Read Archive at NCBI and for real-time pathogen detection."
+
+> module add gcc >4.9
+>
+> module add SKESA
+>
+> #kmer size
+>
+> CK=31
+>
+> skesa --cores 50 --memory 200 --fastq SRR18178238.fastq --contigs_out skesa_k$CK.out --kmer $CK
+
+__It helps a lot to try run the script locally before submitting the script to the cluster.__ It's so disappointing to queue for six hours and find out you add a wrong space in the code. 
+
+### Features of SKESA
+1. It only takes odd number of kmer size
+2. Uses a lot of memory (>100GB) and high CPU cost
+3. Fast
+
+# 2018.12.18
+### Assembly quality assessment
+__QUAST__ is "a quality assessment tool for evaluating and comparing genome assemblies. This tool improves on leading assembly comparison software with new ideas and quality metrics. QUAST can evaluate assemblies both with a reference genome, as well as without a reference. QUAST produces many reports, summary tables and plots to help scientists in their research and in their publications. In this study, we used QUAST to compare several genome assemblers on three datasets. "
+
+After tryed kmer 31,41,51,61,71,81,91 in SKESA. I used QUAST to evaluate these seven assemblies in my own comupter.
+
+> ./quast.py /home/fuqi/Documents/BB2491_HighThroughputAnalysis/project/skesa_* -o /home/fuqi/Documents/BB2491_HighThroughputAnalysis/project
+
+QUAST is very fast!
+
+![QUAST statistics summary](https://github.com/FuqiXu/images/blob/master/statistics.png)
+![QUAST cumulative length](https://github.com/FuqiXu/images/blob/master/cumulative%20length.png)
+
+
+ 
