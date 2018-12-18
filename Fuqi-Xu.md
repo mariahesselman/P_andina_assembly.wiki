@@ -197,6 +197,8 @@ __I am considering discarding this read.__
 
 It shows how often a kmer appears in the reads database. For example, coverage 9, counts 24000, means there are 24000 kmers that appear nine times in the whole dataset. The high count number in coverage one indicates that there are many kmers that only appeared once. It might because of sequencing errors. As for the kmers with coverage higher than 73, it indicates there are many repetitive areas, which agrees with the description of _P.infestan_ genome. In _P.infestan_genenome_, there are around 74% repetitive regions.
 
+From the image, we can conclude that __our genome is 9X genome__
+
 ### File corruption problem
 Solved by rerun.
 
