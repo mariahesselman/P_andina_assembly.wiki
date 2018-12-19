@@ -74,3 +74,5 @@ I ran the assembler abyss with the k+mer sizes we decided to try.
 ### Visualising results
 
 I made a mistake in the bash script used for testing the k-mer sizes and the resulting files were put in my user exhausting the memory. So the assembler was only run on k-mer sizes: 30, 40, 50, and 90. 
+
+![](https://github.com/mariahesselman/images/blob/master/Picture1.png)
