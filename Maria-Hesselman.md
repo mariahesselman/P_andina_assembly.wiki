@@ -59,3 +59,18 @@ N50 = 694 (k-mer size 90)
 [Genome sequence and analysis of the Irish potato famine pathogen Phytophthora infestans (Haas et al., 2009)](https://www-nature-com.focus.lib.kth.se/articles/nature08358)
 
 [Genomic Characterization of a South American Phytophthora Hybrid Mandates Reassessment of the Geographic Origins of Phytophthora infestans (Martin et al. 2015)](https://academic.oup.com/mbe/article/33/2/478/2579558)
+
+## Friday December 14, 2018
+### Project planning
+
+We decided to run our respective assemblers with k-mer sizes between 30 and 90 with 10 step intervals. We then divided up the tasks that we will do once we find the best assembly. I will evaluate our assembly by comparing it to other Phythopthora species reference genomes and seeing how many genes we managed to cover in our assembly. 
+
+## Monday December 17, 2018
+### K-mer test
+
+I ran the assembler abyss with the k+mer sizes we decided to try. 
+
+## Wednesday December 19, 2018
+### Visualising results
+
+I made a mistake in the bash script used for testing the k-mer sizes and the resulting files were put in my user exhausting the memory. So the assembler was only run on k-mer sizes: 30, 40, 50, 60, 70 and 90. 
