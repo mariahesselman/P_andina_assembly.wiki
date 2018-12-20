@@ -80,7 +80,7 @@ I made a mistake in the bash script used for testing the k-mer sizes and the res
 I am now running it on missing k-mer sizes: 60, 70 and 80. I will add these results to the above figure hopefully tomorrow. I am working from Colorado now with very limited internet access. 
 
 ## Thursday December 20, 2018
-### Missing k-mer sizes added
+### Missing k-mer sizes added and assembly stats
 
 ![](https://github.com/mariahesselman/images/blob/master/Picture2.png)
 
@@ -110,3 +110,11 @@ K-mer size 30 also has the best Nx scores of all assemblies:
 ![](https://github.com/mariahesselman/images/blob/master/cumulative_plot.png)
 
 QUAST can also be used for gene predictions with or without a reference meaning that it will be a useful tool for the next steps in the project. 
+
+### Using QUAST with reference genome
+
+I downloaded the *P. infestans* reference genome from:
+
+[P. infestans reference genome](https://www.ebi.ac.uk/ena/data/view/GCA_000142945.1)
+
+I will now play around a bit with QUAST and see how I can use the reference genome to assess the assembly that got the best statistics in the previous step. 
