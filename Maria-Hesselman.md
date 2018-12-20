@@ -105,8 +105,8 @@ Using QUAST to evaluate the 7 assemblies, I can see that a k-mer size of 30 prod
 
 K-mer size 30 also has the best Nx scores of all assemblies:
 
-![](https://github.com/mariahesselman/images/blob/master/Nx_plot.pdf)
+![](https://github.com/mariahesselman/images/blob/master/Nx_plot.png)
 
-![](https://github.com/mariahesselman/images/blob/master/cumulative_plot.pdf)
+![](https://github.com/mariahesselman/images/blob/master/cumulative_plot.png)
 
 QUAST can also be used for gene predictions with or without a reference meaning that it will be a useful tool for the next steps in the project. 
