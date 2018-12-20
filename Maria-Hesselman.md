@@ -89,3 +89,24 @@ I will try to evaluate the assemblies using QUAST.
 "QUAST stands for QUality ASsessment Tool. The tool evaluates genome assemblies by computing various metrics."
 
 [QUAST manual](http://quast.bioinf.spbau.ru/manual.html#sec1)
+
+`wget https://downloads.sourceforge.net/project/quast/quast-5.0.2.tar.gz`
+
+`tar -xzf quast-5.0.2.tar.gz`
+
+`chmod +x ./quast-5.0.2/quast.py`
+
+`./quast-5.0.2/quast.py ./fasta_files/k_*-3.fa -o ./`
+
+
+Using QUAST to evaluate the 7 assemblies, I can see that a k-mer size of 30 produces the best assembly.
+
+![](https://github.com/mariahesselman/images/blob/master/Screenshot%202018-12-20%20at%2021.14.19.png)
+
+K-mer size 30 also has the best Nx scores of all assemblies:
+
+![](https://github.com/mariahesselman/images/blob/master/Nx_plot.pdf)
+
+![](https://github.com/mariahesselman/images/blob/master/cumulative_plot.pdf)
+
+QUAST can also be used for gene predictions with or without a reference meaning that it will be a useful tool for the next steps in the project. 
