@@ -78,3 +78,14 @@ I made a mistake in the bash script used for testing the k-mer sizes and the res
 ![](https://github.com/mariahesselman/images/blob/master/Picture1.png)
 
 I am now running it on missing k-mer sizes: 60, 70 and 80. I will add these results to the above figure hopefully tomorrow. I am working from Colorado now with very limited internet access. 
+
+## Thursday December 20, 2018
+### Missing k-mer sizes added
+
+![](https://github.com/mariahesselman/images/blob/master/Picture2.png)
+
+I will try to evaluate the assemblies using QUAST.
+
+"QUAST stands for QUality ASsessment Tool. The tool evaluates genome assemblies by computing various metrics."
+
+[QUAST manual](http://quast.bioinf.spbau.ru/manual.html#sec1)
