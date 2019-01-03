@@ -308,3 +308,15 @@ A de novo sequence assembler intended for short paired-end reads and large genom
 # 2019.01.03
 ### Gene Prediction with QUAST
 "A comparison of the CHS genes from P. andina with the corresponding genes in P. infestans (and if you are interested, some other oomycetes)"
+
+1. Download P.infestans genome
+[GCF_000142945.1_ASM14294v1_genomic.fna](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/142/945/GCF_000142945.1_ASM14294v1/GCF_000142945.1_ASM14294v1_genomic.fna.gz)
+[P.infestans genome annotation](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/142/945/GCF_000142945.1_ASM14294v1/GCF_000142945.1_ASM14294v1_genomic.gbff.gz)
+ 
+ median total length (Mb): 190.329
+
+ median protein count: 17797
+
+ median GC%: 36.9
+
+2. CHS gene
