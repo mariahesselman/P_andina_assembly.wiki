@@ -1,21 +1,26 @@
 # 2018.11.29
-## Project meeting
-### Tasks 
+__Tasks__ 
+
 1. How to perform genome assembly in an unknown species?
 2. How to compare the de novo assembly with other assemblies
 3. Using blast to find the other species in hybridization
-### Resources:
+
+__Resources__
+
 1. De novo assembly validation tutorial in Scilife 
 2. Data source: https://gold.jgi.doe.gov/project?id=8434
 3. Biostar handbook
-### Tools: 
+
+__Tools__ 
+
 De Bruijn Assemblers: Trinity, forge, abyss, velvet
 recommended by Illumina
 
 __When git committing, specify the git branch__
 
 # 2018.11.30
-## Presentation Notes
+__Presentation Notes__
+
 1. BLAST will help when scaffolding doesn't work.
 2. __Assembly tools__:
    ABySS, Velvet SPAdes assembler: De Bruijn model; 
@@ -26,11 +31,15 @@ __When git committing, specify the git branch__
    BUSCO
 
 # 2018.12.02
-## LITERATURE
-## Assembly tutorial: Biostar handbook
+
+__LITERATURE__
+
+__Assembly tutorial: Biostar handbook__
+
 The _white whale_ of assembly: Obtaining a single linear genome. However, this is not possible because of the large-scale genomic variation.
 
 Different assemblers are designed for different data. Illumina-based assembler requires shorter read lengths. PacBio-based assemblers should deal with the high error rates.
+
 ### Step 1: Data Overview
 1. What kind of systematic errors in the sequencing and the error rate.
 2. Read length, including median, distribution, maximum.
@@ -55,14 +64,18 @@ Increasing the k-mer size will lead to a decrease of identical k-mers. A long k-
 __In general, you should use the largest k-mer size possible__
 ### Step6: Visualization
 IGV, coverage
-## Phytophthora emergency paper
+
+__Phytophthora emergency paper__
+
 1. One mechanism of emergence of plant pathogens is the hybridization between individuals of different species or subspecies, which may allow rapid evolution and adaptation to new hosts or environments.
 2. P._andina_ isolates have one allele derived from a P.infestans parent and a second divergent allele from the unknown species belonging to the _Phytophthora_ clade 1c.
 3. Some close relatives: P.mirabilis, P.ipomoeae.
 4. Important genes in identification: ypt1, trp1, btub, PiTG11126
 5. __P._infestans_ genome is large(240Mb), highly repetitive(~74%) and identical or nearly identical with P._andina_ in ITS sequences.__
 6. The Andes are a hotspot of Phytophthora diversification.
-## P.infestans genome paper 
+
+__P.infestans genome paper__
+ 
 __Nice Paper!__
 ![genome assembly statistics](https://media.nature.com/full/nature-assets/nature/journal/v461/n7262/images/nature08358-t1.jpg)
 ## INPUT DATA DESCRIPTION
@@ -91,7 +104,7 @@ __I am not going to perform quality control of the reads data since the data is 
 
 > __zcat + pipeline__ exploring large file without complete decompressing.
 
-## SOFTWARE
+__SOFTWARE__
 > module add bioinfo-tools
 >
 > module avail
@@ -107,13 +120,14 @@ Trinity is a transcriptome assembler. Lars recommended __SGA__ as an alternative
 >'SGA/0.10.14'
 
 SGA is a __de novo__ genome assembler based on the concept of __string graphs__. The major goal of SGA is to be very __memory efficient__, which is achieved by using a compressed representation of DNA sequence reads.
-### Readings
+__Readings__
 1. [The SGA assembler](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3290790/) 
 2. [SGA example](https://github.com/jts/sga/tree/master/src/examples) 
 3. [assembly tutorial overall](https://bioinformaticsdotca.github.io/BiCG_2017_mod3_assembly)
 
 # 2018.12.04
-### STEP1: SGA preprocess
+__STEP1: SGA preprocess__
+
 Prepare reads for assembly. It can perform optional quality filtering/trimming. By default
 it will discard reads that have uncalled bases ('N' or '.'). It is mandatory to run this command on real data. 
 >sga preprocess -o SRRxxx.pre.fastq.gz SRRxxx.fastq.gz
@@ -141,7 +155,8 @@ I copied these parameters from the sga example script directly. __Will adjust th
 
 In the example, they said this is the only parameter. __I Don't understand__
 
-### preprocess
+__preprocess__
+
     sga preprocess -o SRR1817238.pre.fastq /proj/uppstore2018202/fuqi/SRR1817238.fastq
     echo "preprocess done"
 
@@ -187,7 +202,8 @@ __VERY STRANGE OUTPUT__
 
 __I am considering discarding this read.__
 
-## Skype with Lars
+__Skype with Lars__
+
 1. k-mers that have tried: 64bp to 160bp
 2. Phylogenic analysis might be helpful in the gene and species identification stage.
 
@@ -242,7 +258,8 @@ I switched to __SKESA__
 
 __It helps a lot to try run the script locally before submitting the script to the cluster.__ It's so disappointing to queue for six hours and find out you add a wrong space in the code. 
 
-### Features of SKESA
+__Features of SKESA__
+
 1. It only takes odd number of kmer size
 2. Uses a lot of memory (>100GB) and high CPU cost
 3. Fast
@@ -263,6 +280,31 @@ QUAST is very fast!
 
 Based on this table, __kmer = 41 is the best parameter__, although the N50 is not the biggest.
 
+# 2019.01.02
+We compared different assembly results and selected the best assemble result for further analysis.
+Maria's assemble with kmer 30 returns the best result.
 
+||Assembler|BestKmer|N50|
+|--|--:|--:|--:|
+|Maria|Abyss|20|1204 |
+|Fuqi|skesa|31|901|
 
- 
+### Description of Abyss_k30.fa
+> python2 quast.py abyss_k30.fa 
+
+Number of contigs:28029 
+
+Largest Contig: 9512 
+
+N50: 1204
+
+![Abyss Kmer30](https://github.com/FuqiXu/images/blob/master/Abyss_k30_overview.png)
+
+### Abyss Assembler
+A de novo sequence assembler intended for short paired-end reads and large genomes.
+
+"A common shortcoming of the available tools is their inability to efficiently assemble vast amounts of data generated from large-scale sequencing projects, such as the sequencing of individual human genomes to catalog natural genetic variation. To address this limitation, we developed ABySS (Assembly By Short Sequences), a parallelized sequence assembler. "
+
+# 2019.01.03
+### Gene Prediction with QUAST
+"A comparison of the CHS genes from P. andina with the corresponding genes in P. infestans (and if you are interested, some other oomycetes)"
