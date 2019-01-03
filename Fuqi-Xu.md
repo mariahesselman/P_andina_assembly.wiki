@@ -309,7 +309,7 @@ A de novo sequence assembler intended for short paired-end reads and large genom
 ### Gene Prediction with QUAST
 "A comparison of the CHS genes from P. andina with the corresponding genes in P. infestans (and if you are interested, some other oomycetes)"
 
-1. Download P.infestans genome
+### 1. Download P.infestans genome
 [GCF_000142945.1_ASM14294v1_genomic.fna](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/142/945/GCF_000142945.1_ASM14294v1/GCF_000142945.1_ASM14294v1_genomic.fna.gz)
 [P.infestans genome annotation](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/142/945/GCF_000142945.1_ASM14294v1/GCF_000142945.1_ASM14294v1_genomic.gbff.gz)
  
@@ -319,4 +319,32 @@ A de novo sequence assembler intended for short paired-end reads and large genom
 
  median GC%: 36.9
 
-2. CHS gene
+### 2. Run Quast
+
+__Gene prediction with quast takes a lot of memory__
+
+Quast in uppmax is version 4.5.4, not the latest one. --fungus tag not available.
+
+> module add quast
+>
+> cd ~/Assembly/project
+>
+> quast.py data/Abyss_k30.fa -o genePrid/ -R ref/GCF_000142945.1_ASM14294v1_genomic.fna -G ref/GCF_000142945.1_ASM14294v1_genomic.gbff --gene-finding
+
+__Gene prediction failed.__ No clear error report. Might because GeneMark.hmm license expired.
+
+### 3. Get CHS gene
+
+No known CHS genes in P.infestans. Searched other oomycetes instead.
+
+Gene1 ID: 20654271 Species: Phytophthora sojae (strain: P6497) [Fasta](https://www.ncbi.nlm.nih.gov/nuccore/NW_009258115.1?report=fasta&from=13072059&to=13073114&strand=true)
+
+Gene2 ID: 20641245 Species: Phytophthora sojae (strain: P6497) [Fasta](https://www.ncbi.nlm.nih.gov/nuccore/NW_009258115.1?report=fasta&from=12997592&to=12998567&strand=true)
+
+
+
+
+
+
+
+
