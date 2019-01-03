@@ -321,6 +321,12 @@ A de novo sequence assembler intended for short paired-end reads and large genom
 
 ### 2. Run Quast
 
+There are two gene prediction methods in QUAST/5.0.4,
+
+1) GeneMark-ES
+
+2) Glimmer
+
 __Gene prediction with quast takes a lot of memory__
 
 Quast in uppmax is version 4.5.4, not the latest one. --fungus tag not available.
