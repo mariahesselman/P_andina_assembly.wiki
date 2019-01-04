@@ -118,3 +118,7 @@ I downloaded the *P. infestans* reference genome from:
 [P. infestans reference genome](https://www.ebi.ac.uk/ena/data/view/GCA_000142945.1)
 
 I will now play around a bit with QUAST and see how I can use the reference genome to assess the assembly that got the best statistics in the previous step. 
+
+## Friday January 4, 2019
+### Using QUAST and ICARUS to compare the largest contigs in the assembly to the P. infestans genome
+
