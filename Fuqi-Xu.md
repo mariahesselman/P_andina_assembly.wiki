@@ -1,3 +1,12 @@
+# Goals
+1. A description of your assembly and FASTA file with the result.
+
+2. A comparison of the CHS genes from P. andina with the corresponding genes in P. infestans (and if you are interested, some other oomycetes).
+
+3. A comparison of the largest contigs in your assembly with the corresponding parts of the P. infestans genome which was published in 2009 [1]. 
+
+4. There P. andina genome has already been shown to be a hybrid of P. infestans and some other unknown Phytophtora [2]. Can you determine whether this hybrid actually would contribute information to Stefan Klinter’s study?
+
 # 2018.11.29
 __Tasks__ 
 
@@ -346,6 +355,7 @@ No known CHS genes in P.infestans. Searched other oomycetes instead.
 Gene1 ID: 20654271 Species: Phytophthora sojae (strain: P6497) [Fasta](https://www.ncbi.nlm.nih.gov/nuccore/NW_009258115.1?report=fasta&from=13072059&to=13073114&strand=true)
 
 Gene2 ID: 20641245 Species: Phytophthora sojae (strain: P6497) [Fasta](https://www.ncbi.nlm.nih.gov/nuccore/NW_009258115.1?report=fasta&from=12997592&to=12998567&strand=true)
+
 
 
 
