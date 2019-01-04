@@ -122,5 +122,10 @@ I will now play around a bit with QUAST and see how I can use the reference geno
 ## Friday January 4, 2019
 ### Using QUAST and ICARUS to compare the largest contigs in the assembly to the P. infestans genome
 
+
+I ran QUAST with the *P. infestans* genome as reference with the following command:
+
 `./quast-5.0.2/quast.py -o ./largest_contigs/ -r ./fasta_files/AATU01.fasta --eukaryote --large --glimmer ./fasta_files/k_30-3.fa 
 ./quast-5.0.2/quast.py -o ./largest_contigs/ -r ./fasta_files/AATU01.fasta --eukaryote --large --glimmer ./fasta_files/k_30-3.fa`
+
+However, the contig alignment viewer was not produced which is what I am interested in. 
