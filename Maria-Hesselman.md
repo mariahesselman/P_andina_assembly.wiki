@@ -127,4 +127,4 @@ I ran QUAST with the *P. infestans* genome as reference with the following comma
 
 `./quast-5.0.2/quast.py -o ./largest_contigs/ -r ./fasta_files/AATU01.fasta --eukaryote --large --glimmer ./fasta_files/k_30-3.fa`
 
-However, the contig alignment viewer was not produced which is what I am interested in. 
+However, the contig alignment viewer was not produced which is what I am interested in. I have to compile all of the sub-parts of QUAST.
