@@ -320,6 +320,7 @@ A de novo sequence assembler intended for short paired-end reads and large genom
 
 ### 1. Download P.infestans genome
 [GCF_000142945.1_ASM14294v1_genomic.fna](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/142/945/GCF_000142945.1_ASM14294v1/GCF_000142945.1_ASM14294v1_genomic.fna.gz)
+
 [P.infestans genome annotation](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/142/945/GCF_000142945.1_ASM14294v1/GCF_000142945.1_ASM14294v1_genomic.gbff.gz)
  
  median total length (Mb): 190.329
@@ -364,7 +365,6 @@ Just realized we had a chs.fa file provided already.[chs.fa](https://github.com/
 3. __Don't save anything important in a shared folder__. Other people might move or delete it!
 
 ### Description of CHS
-__chs.fa__
 
 11 sequences. __4 species__: P.sojae(2),P.ramorum(2), P.infestans(1), S.parasitica(6)
 
@@ -387,4 +387,27 @@ _ref: Biostar handbook April 2017_
 > makeblastdb -in Abyss_k30.fa -dbtype nucl -out Abyss_k30
 > 
 > tblastn -db Abyss_k30 -query chs.fa -outfmt 7
+
+Output:grinning::relieved:
+
+[chs.fa against P.andina_Abyss_assembly](https://github.com/FuqiXu/images/blob/master/blast_chs_andina.out)
+
+balabalabalaba
+
+![P.andina assembly](https://github.com/FuqiXu/images/blob/master/blast_chs_andina.png)
+
+[chs.fa against P.infestans genome_WGS](https://github.com/FuqiXu/images/blob/master/blast_chs_infestans.out)
+
+balabalabla
+
+![P.infestans](https://github.com/FuqiXu/images/blob/master/blast_chs_infestans.png)
+
+
+
+
+#### Tips: Avoid long waiting time on uppmax 
+:tada::tada::tada: Finally figure out why it takes forever to queue.
+
+sbatch -n : Request that a minimum of minnodes nodes be allocated to this job._If a job's node limits are outside of the range permitted for its associated partition, the job will be left in a PENDING state. This permits possible execution at a later time, when the partition limit is changed_
+
 
