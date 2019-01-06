@@ -356,6 +356,42 @@ Gene1 ID: 20654271 Species: Phytophthora sojae (strain: P6497) [Fasta](https://w
 
 Gene2 ID: 20641245 Species: Phytophthora sojae (strain: P6497) [Fasta](https://www.ncbi.nlm.nih.gov/nuccore/NW_009258115.1?report=fasta&from=12997592&to=12998567&strand=true)
 
+# 2019.01.06
+Just realized we had a chs.fa file provided already.[chs.fa](https://github.com/FuqiXu/images/blob/master/chs.fa)
+
+1. Remember to __go through the original files__ to save more time. 
+2. __Backup__ the raw data when starting the project! 
+3. __Don't save anything important in a shared folder__. Other people might move or delete it!
+
+### Description of CHS
+__chs.fa__
+
+11 sequences. __4 species__: P.sojae(2),P.ramorum(2), P.infestans(1), S.parasitica(6)
+
+__CHS gene__
+
+"Chalcone synthase or naringenin-chalcone synthase (CHS) is an enzyme ubiquitous to higher plants and belongs to a family of polyketide synthase enzymes (PKS) known as type III PKS. Type III PKSs are associated with the production of chalcones, a class of organic compounds found mainly in plants as _natural defense mechanisms_ and as _synthetic intermediates_. CHS was the first type III PKS to be discovered.[1] It is the first committed enzyme in flavonoid biosynthesis.[2] The enzyme catalyzes the conversion of 4-coumaroyl-CoA and malonyl-CoA to naringenin chalcone."
+
+### BLAST, searching for CHS genes in P.andina
+![BLAST in P.andina](https://github.com/FuqiXu/images/blob/master/Nucleotide%20BLAST_%20Align%20two%20or%20mo_chs_P.andina_Blast.cgi.png)
+
+_Not responding, try BLAST on UPPMAX_
+
+__BLAST tutorial__: _ref: Biostar handbook April 2017_
+
+
+> module add bioinfo-tools
+>
+> module add blast/2.7.1
+> 
+
+
+
+
+
+
+
+
 
 
 
