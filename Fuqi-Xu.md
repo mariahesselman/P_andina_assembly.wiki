@@ -392,22 +392,40 @@ Output:grinning::relieved:
 
 [chs.fa against P.andina_Abyss_assembly](https://github.com/FuqiXu/images/blob/master/blast_chs_andina.out)
 
-balabalabalaba
+All eleven CHS genes returns are found in the Abyss assembly file. I used __E-value__ > __bitscore__ > __% identity__ > __alignemnt length__, three parameters to evaluate the output and three best matches are found:
+
+|Species|query|e-value|% identity|alignment length|bit score|
+|-|-|-|-|-|-|
+|P.sojae|chs_Psoj1|0|92.696|575|fsdf|
+|P.ramorum|chs_Pram1|0|93.728|574|df|
+|P.infestan|chs_Pinf|0|99.831|591|1205|
+
+The best alignment of P.andina is chs_Pinfestan.
 
 ![P.andina assembly](https://github.com/FuqiXu/images/blob/master/blast_chs_andina.png)
 
 [chs.fa against P.infestans genome_WGS](https://github.com/FuqiXu/images/blob/master/blast_chs_infestans.out)
 
-balabalabla
+### ? What's the point of blasting P.infestans genome?
 
 ![P.infestans](https://github.com/FuqiXu/images/blob/master/blast_chs_infestans.png)
-
-
-
 
 #### Tips: Avoid long waiting time on uppmax 
 :tada::tada::tada: Finally figure out why it takes forever to queue.
 
 sbatch -n : Request that a minimum of minnodes nodes be allocated to this job._If a job's node limits are outside of the range permitted for its associated partition, the job will be left in a PENDING state. This permits possible execution at a later time, when the partition limit is changed_
 
+### Best Alignment of CHS gene
+> tlastn -query your.fa -db your_db.fa -outfmt 0 -out best_blast.out
 
+[best hit fasta](https://github.com/FuqiXu/images/blob/master/best_hit.fasta)
+
+![best query description](https://github.com/FuqiXu/images/blob/master/best_query%20description.png)
+
+The CHS gene in P.andina assembly aligns with the P.infestans CHS gene perfectly, with only one mismatch at the end of the sequence.
+
+![best alignment](https://github.com/FuqiXu/images/blob/master/best_alignment.png)
+
+__We splitted the work and now I have finished my part!!!__
+
+![Cheers](https://github.com/FuqiXu/images/blob/master/woohoo.gif)
