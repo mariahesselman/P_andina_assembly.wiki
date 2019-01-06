@@ -373,30 +373,18 @@ __CHS gene__
 "Chalcone synthase or naringenin-chalcone synthase (CHS) is an enzyme ubiquitous to higher plants and belongs to a family of polyketide synthase enzymes (PKS) known as type III PKS. Type III PKSs are associated with the production of chalcones, a class of organic compounds found mainly in plants as _natural defense mechanisms_ and as _synthetic intermediates_. CHS was the first type III PKS to be discovered.[1] It is the first committed enzyme in flavonoid biosynthesis.[2] The enzyme catalyzes the conversion of 4-coumaroyl-CoA and malonyl-CoA to naringenin chalcone."
 
 ### BLAST, searching for CHS genes in P.andina
-![BLAST in P.andina](https://github.com/FuqiXu/images/blob/master/Nucleotide%20BLAST_%20Align%20two%20or%20mo_chs_P.andina_Blast.cgi.png)
+_Not responding with the online tool, try BLAST on UPPMAX_
 
-_Not responding, try BLAST on UPPMAX_
-
-__BLAST tutorial__: _ref: Biostar handbook April 2017_
+_ref: Biostar handbook April 2017_
 
 
 > module add bioinfo-tools
 >
 > module add blast/2.7.1
 > 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+> #Run blast indexer
+>
+> makeblastdb -in Abyss_k30.fa -dbtype nucl -out Abyss_k30
+> 
+> tblastn -db Abyss_k30 -query chs.fa -outfmt 7
 
