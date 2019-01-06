@@ -426,6 +426,6 @@ The CHS gene in P.andina assembly aligns with the P.infestans CHS gene perfectly
 
 ![best alignment](https://github.com/FuqiXu/images/blob/master/best_alignment.png)
 
-__We splitted the work and now I have finished my part!!!__
+__We split the work and now I have finished my part!!!__
 
 ![Cheers](https://github.com/FuqiXu/images/blob/master/woohoo.gif)
