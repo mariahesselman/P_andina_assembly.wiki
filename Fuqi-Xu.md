@@ -248,7 +248,8 @@ I can't solve the interupped data problem. So I re downloaded the data and run e
     module add sratools/2.9.1-1
     fastq-dump -F SRR1817238
 # 2018.12.16
-After getting new dataset, re-run the program, checking the script, I still come across interupptions in SGA. And I can't find a solution in google. __ I give up :(__
+After getting new dataset, re-run the program, checking the script, I still come across interupptions in SGA. And I can't find a solution in google. __ I give up :sob::sob::sob:
+
 
 # 2018.12.17
 I switched to __SKESA__
