@@ -405,12 +405,6 @@ The best alignment of P.andina is chs_Pinfestan.
 
 ![P.andina assembly](https://github.com/FuqiXu/images/blob/master/blast_chs_andina.png)
 
-[chs.fa against P.infestans genome_WGS](https://github.com/FuqiXu/images/blob/master/blast_chs_infestans.out)
-
-### ? What's the point of blasting P.infestans genome?
-
-![P.infestans](https://github.com/FuqiXu/images/blob/master/blast_chs_infestans.png)
-
 #### Tips: Avoid long waiting time on uppmax 
 :tada::tada::tada: Finally figure out why it takes forever to queue.
 
