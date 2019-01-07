@@ -157,6 +157,14 @@ Tasks today:
 
 2. I will analyse the BLAST results from searching our best assembly against the infestans genome.
 
+I couldn't make sense of the BLAST output that I got from my teammate so I decided to re-do the blast search using only the longest contigs of our assembly. For this I wrote a fasta parser in Python that extracts contigs longer than 3000 bases from our assembly. There are 94 contigs longer than 3000 bases.
+
+My parser is available here: [Fasta parser](https://github.com/mariahesselman/P_andina_assembly/blob/Maria/scripts/fasta_parser.py)
+
+I will now blast these 94 contigs against the P. infestans genome. 
+
 3. I will produce a figure showing some stats about our best assembly.
 
 4. I will put our findings into a biological context. 
+
+
