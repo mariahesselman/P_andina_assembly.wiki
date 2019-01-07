@@ -161,10 +161,13 @@ I couldn't make sense of the BLAST output that I got from my teammate so I decid
 
 My parser is available here: [Fasta parser](https://github.com/mariahesselman/P_andina_assembly/blob/Maria/scripts/fasta_parser.py)
 
-I will now blast these 94 contigs against the P. infestans genome. 
+I will now blast these 94 contigs against the P. infestans genome.
+
+`makeblastdb -in /home/mches/P_andina/data/Phytophthora_andina/AATU01.fasta -dbtype nucl -out infestans_db 
+
+blastn -db infestans_db -query /proj/uppstore2018202/mches/long_contigs.fa -out blast_result -max_hsps 1` 
 
 3. I will produce a figure showing some stats about our best assembly.
 
 4. I will put our findings into a biological context. 
-
 
