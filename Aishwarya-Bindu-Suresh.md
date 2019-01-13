@@ -1,4 +1,4 @@
-
+![](file:///Users/aish/Desktop/Screen%20Shot%202019-01-08%20at%2023.18.16.png)
 # Project title: Assembling Phytophthora andina
 **Date:29/11/2018**
 ### **Research question: Identify unknown Phytophthora and determine whether P.andina is good option to study CHS genes.**
