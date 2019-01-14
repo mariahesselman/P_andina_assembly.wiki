@@ -1,4 +1,4 @@
-![](file:///Users/aish/Desktop/Screen%20Shot%202019-01-08%20at%2023.18.16.png)
+
 # Project title: Assembling Phytophthora andina
 **Date:29/11/2018**
 ### **Research question: Identify unknown Phytophthora and determine whether P.andina is good option to study CHS genes.**
@@ -55,6 +55,24 @@
 * Had a meeting with project group to divide up tasks
 * Attended lecture on poster presentation
 * Read paper on poster presentation
+
+**Date: 13/1/2019**
+* Tried a batch script which would take different kmer values to produce different assemblies with velvet. 
+  However, velvet only managed to produce index files with different kmer values and not assemblies. This might be 
+  because of memory issues instead of problems with the actual bash script.
+* Velvet worked with kmer 30 but failed to work from kmer 40
+* Continued to work with SPAdes instead of working with velvet.
+* Spades assembly with kmer value 61 was obtained as the best assembly.
+
+**Date: 14/1/2019**
+* Tried to align assembly obtained using Abyss with P.infestans genome
+* Mummer, blat and blast were a few good otions
+* Tried mummer on galaxy but could not obtain any result even after running mummer overnight.
+* Blast was chosen instead of blat because blast is more sensitive.
+* Created a database with P.infestans genome using makeblastdb
+* used blastn to align assembly obtained using Abyss(kmer = 30) to P.infestans
+*  Obtained a very large alignment out file 
+
 
  
 
