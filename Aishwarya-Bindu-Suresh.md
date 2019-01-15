@@ -40,12 +40,13 @@
 
 **Date: 7/12/2018** 
 * Tried spades instead of velvet, got an assembly but with an error message saying that the job was finished abnormally
-* Default kmer values were used with spades
+* Default kmer values were used with spades initially
 * Memory issues were experienced.
 * Find a way to get N50 value from spades output
 *  Bandage can be used to look at contigs.
 * Try velvet again with 30 as kmer value
 * Set path of output directory from velvet to uppstore
+
 
 **Date: 14/12/2018**
 * Managed to run velvet assembler on dataset with Kmer value 30
@@ -64,6 +65,7 @@
 * Velvet worked with kmer 30 but failed to work from kmer 40
 ![](https://user-images.githubusercontent.com/36620060/51159301-c0285b80-1888-11e9-97e3-177bff1d105d.png)
 * Continued to work with SPAdes instead of working with velvet.
+![](https://user-images.githubusercontent.com/36620060/51160099-b56fc580-188c-11e9-88ac-3bbaf5e614ae.png)
 * Spades assembly with kmer value 61 was obtained as the best assembly.
 
 ![](https://user-images.githubusercontent.com/36620060/51083332-cb5c7980-1718-11e9-9b27-8144e1ee2d84.png)
