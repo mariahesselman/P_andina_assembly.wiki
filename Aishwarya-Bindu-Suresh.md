@@ -63,8 +63,7 @@
 * Velvet worked with kmer 30 but failed to work from kmer 40
 * Continued to work with SPAdes instead of working with velvet.
 * Spades assembly with kmer value 61 was obtained as the best assembly.
-https://github.com/mariahesselman/P_andina_assembly/issues/1#issue-398632564
-
+![](https://github.com/mariahesselman/P_andina_assembly/issues/1#issue-398632564)
 **Date: 14/1/2019**
 * Tried to align assembly obtained using Abyss with P.infestans genome
 * Mummer, blat and blast were a few good otions
