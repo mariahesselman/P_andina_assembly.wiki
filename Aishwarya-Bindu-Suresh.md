@@ -70,8 +70,9 @@
 * Tried mummer on galaxy but could not obtain any result even after running mummer overnight.
 * Blast was chosen instead of blat because blast is more sensitive.
 * Created a database with P.infestans genome using makeblastdb
-* used blastn to align assembly obtained using Abyss(kmer = 30) to P.infestans
-*  Obtained a very large alignment out file 
+* used blastn to align assembly(all contigs) obtained using Abyss(kmer = 30) to P.infestans genome
+*  Obtained a very large alignment out file
+
 
 
  
