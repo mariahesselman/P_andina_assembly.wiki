@@ -67,7 +67,7 @@
 * Continued to work with SPAdes instead of working with velvet.
 ![](https://user-images.githubusercontent.com/36620060/51160099-b56fc580-188c-11e9-88ac-3bbaf5e614ae.png)
 * Spades assembly with kmer value 61 was obtained as the best assembly.
-
+* Quality of the assemblies were assessed using QUAST.
 ![](https://user-images.githubusercontent.com/36620060/51083332-cb5c7980-1718-11e9-9b27-8144e1ee2d84.png)
 ![](https://user-images.githubusercontent.com/36620060/51083333-cf889700-1718-11e9-86a9-5adb916ad84a.png)
 **Date: 14/1/2019**
