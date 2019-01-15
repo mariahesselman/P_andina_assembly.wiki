@@ -64,7 +64,7 @@
 * Continued to work with SPAdes instead of working with velvet.
 * Spades assembly with kmer value 61 was obtained as the best assembly.
 
-![](https://github.com/mariahesselman/P_andina_assembly/issues/1#issue-398632564)
+![](https://user-images.githubusercontent.com/36620060/51083332-cb5c7980-1718-11e9-9b27-8144e1ee2d84.png)
 
 **Date: 14/1/2019**
 * Tried to align assembly obtained using Abyss with P.infestans genome
