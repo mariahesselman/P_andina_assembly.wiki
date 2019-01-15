@@ -77,6 +77,7 @@
 * Blast was chosen instead of blat because blast is more sensitive.
 * Created a database with P.infestans genome using makeblastdb
 * used blastn to align assembly(all contigs) obtained using Abyss(kmer = 30) to P.infestans genome
+![](https://user-images.githubusercontent.com/36620060/51160155-fb2c8e00-188c-11e9-872e-7c9e6be50346.png)
 *  Obtained a very large alignment out file
 
 
