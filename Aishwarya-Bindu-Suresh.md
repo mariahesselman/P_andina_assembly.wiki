@@ -70,7 +70,7 @@
 ![](https://user-images.githubusercontent.com/36620060/51083333-cf889700-1718-11e9-86a9-5adb916ad84a.png)
 **Date: 14/1/2019**
 * Tried to align assembly obtained using Abyss with P.infestans genome
-* Mummer, blat and blast were a few good otions
+* Mummer, blat and blast were a few good options
 * Tried mummer on galaxy but could not obtain any result even after running mummer overnight.
 * Blast was chosen instead of blat because blast is more sensitive.
 * Created a database with P.infestans genome using makeblastdb
