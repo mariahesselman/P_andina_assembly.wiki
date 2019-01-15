@@ -62,6 +62,7 @@
   because of memory issues instead of problems with the actual bash script.
 ![](https://user-images.githubusercontent.com/36620060/51159304-c61e3c80-1888-11e9-81d6-788e67f93ee6.png)
 * Velvet worked with kmer 30 but failed to work from kmer 40
+![](https://user-images.githubusercontent.com/36620060/51159301-c0285b80-1888-11e9-97e3-177bff1d105d.png)
 * Continued to work with SPAdes instead of working with velvet.
 * Spades assembly with kmer value 61 was obtained as the best assembly.
 
